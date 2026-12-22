@@ -1,0 +1,20 @@
+tests/__tests__/react-meta-isolation.spec.ts
+  s_cec7cded6a92de::t_dbf56c756bb26e 31,53
+  s_cec7cded6a92de::t_0c3ed9ac135917 2,4-7,9-28,32-52,54-55,57-75,77-79,81-85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "4fe0f7fb94bea47b0872e0f7d390f35140ae6509",
+  "prompts": {},
+  "sessions": {
+    "s_cec7cded6a92de": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29cc6-47f6-78b2-b57f-43a62902518b",
+        "model": "DeepSeek-V4-Pro-local-joybuilder"
+      },
+      "human_author": "alvinhui <alvin.hui@qq.com>"
+    }
+  }
+}
