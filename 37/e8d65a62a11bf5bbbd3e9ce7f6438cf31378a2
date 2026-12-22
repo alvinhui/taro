@@ -1,0 +1,23 @@
+packages/taro-framework-react/src/runtime/react-meta.ts
+  s_cec7cded6a92de::t_1bc00f0f6f9b28 13-17,19,23-24,29,31
+  s_cec7cded6a92de::t_c6c8ea094480dd 20,22,30
+tests/__tests__/react-meta-isolation.spec.ts
+  s_cec7cded6a92de::t_7e143e472bc6b5 1-8,10-29,31-33,35-51,53-65
+  s_cec7cded6a92de::t_d9f31f98d83abc 9,30,34,52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "37e8d65a62a11bf5bbbd3e9ce7f6438cf31378a2",
+  "prompts": {},
+  "sessions": {
+    "s_cec7cded6a92de": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29cc6-47f6-78b2-b57f-43a62902518b",
+        "model": "DeepSeek-V4-Pro-local-joybuilder"
+      },
+      "human_author": "alvinhui <alvin.hui@qq.com>"
+    }
+  }
+}
